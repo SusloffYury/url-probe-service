@@ -15,7 +15,7 @@ func Load() *Config {
 	return &Config{
 		Address:       ":8080",
 		Workers:       5,
-		TokenTTL:      600 * time.Second,
+		TokenTTL:      30 * time.Second,
 		MaxURLsPerReq: 1000,
 	}
 }
